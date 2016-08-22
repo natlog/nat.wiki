@@ -1,0 +1,1 @@
+- Silently reject duplicates: `on`
