@@ -11,6 +11,10 @@
         
         ↪ the above link appears as `.../wiki/↪` and is [% encoded](https://en.wikipedia.org/wiki/Percent-encoding) upon copy
 
+### Usage note
+
+- In markdown [the format of these notes at time of writing], lists 'newlined' with 2 spaces will not be displayed differently by line-start spacing (list indentation), so either changing the symbol [incl. diacritics], repetition etc. could be used to differentiate (i.e. a sequence, or for a vector with direction, chain/antichain)
+
 ### Further reading
 
 - The above symbol is categorised under [Translingual lemmas](https://en.wiktionary.org/wiki/Category:Translingual_lemmas)
@@ -18,7 +22,7 @@
   - see:  
     ↪ Wikipedia: [Category theory](https://en.wikipedia.org/wiki/Category_theory)  
     ↪ Wiktionary: [category theory](https://en.wiktionary.org/wiki/category_theory)  
-      ↪ Wiktionary translingual ( _“mul”_ ) category: [Category theory](https://en.wiktionary.org/wiki/Category:mul:Category_theory)  
+    ↪ Wiktionary translingual ( _“mul”_ ) category: [Category theory](https://en.wiktionary.org/wiki/Category:mul:Category_theory)  
     ↪ my note on [_Readings: category theory_](permut.co/Readings-category-theory/)
 
 ## Path collection
