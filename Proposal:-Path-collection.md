@@ -44,4 +44,5 @@
 
 ### See also
 
-- [Unicode equivalence](https://en.wikipedia.org/wiki/Unicode_equivalence) (`...` ⇒ `…` is non-canonical)
+- [Unicode equivalence](https://en.wikipedia.org/wiki/Unicode_equivalence) 
+  - NB: `...` ⇒ `…` is non-canonical
