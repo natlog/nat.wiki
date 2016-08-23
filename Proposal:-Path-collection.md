@@ -11,6 +11,14 @@
         
         ↪ the above link appears as `.../wiki/↪` and is [% encoded](https://en.wikipedia.org/wiki/Percent-encoding) upon copy
 
+### Further reading
+
+- The above symbol is categorised under [Translingual lemmas](https://en.wiktionary.org/wiki/Category:Translingual_lemmas)
+- Other unicode code points in the same block are not annotated as such, making me wonder if it's been added by some ardent category theorist
+  - see:  
+    ↪ Wikipedia: [category theory](), Wiktionary translingual ( _“mul”_ ) category: [Category theory](https://en.wiktionary.org/wiki/Category:mul:Category_theory)
+    ↪ my note on [_Readings: category theory_](permut.co/Readings-category-theory/)
+
 ## Path collection
 
 - Set collection is simplest (tabulation) and connection is probably only some form of metadata
