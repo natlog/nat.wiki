@@ -1,5 +1,5 @@
 - Set collection is simplest (tabulation) and connection is probably only some form of metadata
-  - See: note on _source_ text as metadata ❧ lmmx/queck ∷ [Meta: Design: Entry storage](https://github.com/lmmx/queck/wiki/Meta:-Design:-Entry-storage)
+  - See: note on _source_ text as metadata ❧ `lmmx/queck` ∷ [Meta: Design: Entry storage](https://github.com/lmmx/queck/wiki/Meta:-Design:-Entry-storage)
     - [•] map =/= territory essentially, but territory being ground truth
 - Collecting set of resources, some e.g. tweets, intrinsically 'point to' others within a set and can be assumed directed
   - [↪] † _“unto”, “upon”, “onto”, “over”_
