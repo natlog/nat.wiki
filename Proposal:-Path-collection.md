@@ -8,7 +8,8 @@
     - transliterating the unicode code points to symbol
     - using a lookup service such as Wiktionary: https://en.wiktionary.org/wiki/%E2%86%AA
       - note that modern browsers do this in the background for ease of reading,  
-        the above link appears as `.../wiki/↪` and percent encoded upon copy
+        
+        ↪ the above link appears as `.../wiki/↪` and percent encoded upon copy
 
 ## Path collection
 
