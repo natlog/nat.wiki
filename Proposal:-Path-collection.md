@@ -14,6 +14,11 @@
 ### Usage note
 
 - In markdown [the format of these notes at time of writing], lists 'newlined' with 2 spaces will not be displayed differently by line-start spacing (list indentation), so either changing the symbol [incl. diacritics], repetition etc. could be used to differentiate (i.e. a sequence, or for a vector with direction, chain/antichain)
+  - `[` and `]` are used as commands in the R programming language, for subsetting and act differently when repeated (`[[`), e.g.:
+  ```
+data.frame[1,1]
+```
+    - ...<sup>`TODO:finish developing these notes`</sup>
 
 ### Further reading
 
