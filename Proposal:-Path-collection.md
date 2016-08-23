@@ -4,6 +4,11 @@
   - [↪] `↪` used as an annotation on a sub-node can be used to indicate this relation
   - Unicode code point [U+21AA](http://unicode.org/cldr/utility/character.jsp?a=21AA) - noted henceforth in a machine-readable way as:
     - [U`21aa`]
+  - ... a parser [_i.e._ computer program] can use this representation by:
+    - transliterating the unicode code points to symbol
+    - using a lookup service such as Wiktionary: https://en.wiktionary.org/wiki/%E2%86%AA
+      - note that modern browsers do this in the background for ease of reading,  
+        the above link appears in the browser as `.../wiki/↪` and percent encoded upon copy
 
 ## Path collection
 
