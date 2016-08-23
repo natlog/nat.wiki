@@ -5,6 +5,14 @@
   - [↪] † _“unto”, “upon”, “onto”, “over”_
   - [↪] ‡ _“about”, “around”_
   - ...
-  - [•] (parenthetical - as in circular _record_ symbol, square stop symbol [to ignore for a moment the filled status and focus on geometry]
+  - [•] parenthetical (as in circular _record_ symbol, square stop symbol)
+    - [▪] to ignore for a moment the filled status and focus on geometry
+    - cf. square parenthetical `[▪]`
+    - [U`2022`]
+  - [▪] square-parenthetical (as in square stop symbol, something that is 'a given')
+    - cf. rounded parenthetical `[•]`
+    - [U`25aa`]
+  - [‣] `TODO:assign`
+    - [U`2023`]
   - ...
   - see [CITO](http://www.sparontologies.net/ontologies/cito/source.html), NCBI-sanctioned citation ontology
