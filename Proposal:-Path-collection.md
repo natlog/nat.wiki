@@ -2,7 +2,7 @@
 
 - `↪` is the translingual symbol for [embedding](https://en.wiktionary.org/wiki/embedding#English), [inclusion](https://en.wiktionary.org/wiki/inclusion#English) [maps](https://en.wiktionary.org/wiki/map#English) (Wiki: [embedding](https://en.wikipedia.org/wiki/Embedding), [inclusion map](https://en.wikipedia.org/wiki/Inclusion_map))
   - [↪] `↪` used as an annotation on a sub-node can be used to indicate this relation
-  - Unicode code point [`21aa`](http://unicode.org/cldr/utility/character.jsp?a=21AA) - noted henceforth in a machine-readable way as:
+  - Unicode code point [`21AA`](http://unicode.org/cldr/utility/character.jsp?a=21AA) - noted henceforth in a machine-readable way as:
     - [U`21aa`]
 
 ## Path collection
