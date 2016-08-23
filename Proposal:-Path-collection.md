@@ -1,0 +1,7 @@
+- Set collection is simplest (tabulation) and connection is probably only some form of metadata
+  - See: note on _source_ text as metadata (map =/= territory essentially, but territory being ground truth)
+- Collecting set of resources, some e.g. tweets, intrinsically 'point to' others within a set and can be assumed directed
+  - [↪] † _“unto”, “upon”, “onto”, “over”_
+  - [↪] ‡ _“about”, “around”_
+  - ...
+  - see [CITO](http://www.sparontologies.net/ontologies/cito/source.html), NCBI-sanctioned citation ontology
