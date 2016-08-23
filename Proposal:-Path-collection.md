@@ -45,4 +45,4 @@
 ### See also
 
 - [Unicode equivalence](https://en.wikipedia.org/wiki/Unicode_equivalence) 
-  - NB: `...` ⇒ `…` is non-canonical
+  - NB: `...` ⇒ `…` is non-canonical, i.e. not 'translingual' but a form of inclusion map
