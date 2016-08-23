@@ -21,3 +21,8 @@
 
 - [∷] `TODO:assign` (new page [genre] ?)
   - [U`2237`]
+
+- - -
+
+- […] see lmmx/queck ∷ [User: Notice: Research system](https://github.com/lmmx/queck/wiki/User%3A-Notice%3A-Research-system)
+  - [U`2026`]
