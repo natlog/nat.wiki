@@ -16,8 +16,9 @@
 - The above symbol is categorised under [Translingual lemmas](https://en.wiktionary.org/wiki/Category:Translingual_lemmas)
 - Other unicode code points in the same block are not annotated as such, making me wonder if it's been added by some ardent category theorist
   - see:  
-    ↪ Wikipedia: [category theory]()
-    ↪ Wiktionary translingual ( _“mul”_ ) category: [Category theory](https://en.wiktionary.org/wiki/Category:mul:Category_theory)
+    ↪ Wikipedia: [Category theory](https://en.wikipedia.org/wiki/Category_theory)  
+    ↪ Wiktionary: [category theory](https://en.wiktionary.org/wiki/category_theory)  
+      ↪ Wiktionary translingual ( _“mul”_ ) category: [Category theory](https://en.wiktionary.org/wiki/Category:mul:Category_theory)  
     ↪ my note on [_Readings: category theory_](permut.co/Readings-category-theory/)
 
 ## Path collection
