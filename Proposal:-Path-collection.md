@@ -20,7 +20,7 @@ data.frame[1,1]
 ```
     - ...
 
-- <sup>`TODO:finish developing these notes`</sup>
+<sup>`TODO:finish developing these notes`</sup>
 
 ### Further reading
 
