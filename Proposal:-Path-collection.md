@@ -16,6 +16,8 @@
     - [U`2023`]
   - ...
   - see [CITO](http://www.sparontologies.net/ontologies/cito/source.html), NCBI-sanctioned citation ontology
+  - ...
+  - 
 
 - - -
 
@@ -26,3 +28,7 @@
 
 - […] see lmmx/queck ∷ [User: Notice: Research system](https://github.com/lmmx/queck/wiki/User%3A-Notice%3A-Research-system)
   - [U`2026`]
+
+### See also
+
+- [Unicode equivalence](https://en.wikipedia.org/wiki/Unicode_equivalence) (`...` ⇒ `…` is non-canonical)
